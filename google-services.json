@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "794272630421",
+    "project_id": "campuseventnavigator",
+    "storage_bucket": "campuseventnavigator.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:794272630421:android:abd6d9fcc57ef6161abd9c",
+        "android_client_info": {
+          "package_name": "com.example.campuseventnavigator2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC6NWa3JrIGdKY1pq0X4TBNpdm5eUvCq0c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
